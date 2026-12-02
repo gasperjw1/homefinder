@@ -1,128 +1,128 @@
 {
-  "last_updated": "2026-11-30T23:16:00.549992+00:00",
-  "total_listings": 36902,
+  "last_updated": "2026-12-02T07:43:09.377018+00:00",
+  "total_listings": 36441,
   "by_county": {
-    "New York County, NY": 274,
-    "Kings County, NY": 4379,
-    "Queens County, NY": 5470,
-    "Bronx County, NY": 1442,
-    "Richmond County, NY": 1228,
-    "Westchester County, NY": 1766,
-    "Nassau County, NY": 2539,
-    "Suffolk County, NY": 3653,
-    "Rockland County, NY": 766,
-    "Bergen County, NJ": 1844,
-    "Hudson County, NJ": 1850,
-    "Essex County, NJ": 1504,
-    "Passaic County, NJ": 875,
-    "Union County, NJ": 898,
-    "Middlesex County, NJ": 1840,
-    "Morris County, NJ": 989,
-    "Monmouth County, NJ": 1938,
-    "Fairfield County, CT": 1923,
-    "New Haven County, CT": 1795
+    "New York County, NY": 273,
+    "Kings County, NY": 4309,
+    "Queens County, NY": 5404,
+    "Bronx County, NY": 1409,
+    "Richmond County, NY": 1225,
+    "Westchester County, NY": 1731,
+    "Nassau County, NY": 2511,
+    "Suffolk County, NY": 3597,
+    "Rockland County, NY": 750,
+    "Bergen County, NJ": 1852,
+    "Hudson County, NJ": 1824,
+    "Essex County, NJ": 1505,
+    "Passaic County, NJ": 868,
+    "Union County, NJ": 894,
+    "Middlesex County, NJ": 1827,
+    "Morris County, NJ": 987,
+    "Monmouth County, NJ": 1894,
+    "Fairfield County, CT": 1874,
+    "New Haven County, CT": 1779
   },
   "counties": {
     "manhattan": {
       "name": "New York County, NY",
       "state": "NY",
-      "count": 274
+      "count": 273
     },
     "brooklyn": {
       "name": "Kings County, NY",
       "state": "NY",
-      "count": 4379
+      "count": 4309
     },
     "queens": {
       "name": "Queens County, NY",
       "state": "NY",
-      "count": 5470
+      "count": 5404
     },
     "bronx": {
       "name": "Bronx County, NY",
       "state": "NY",
-      "count": 1442
+      "count": 1409
     },
     "staten_island": {
       "name": "Richmond County, NY",
       "state": "NY",
-      "count": 1228
+      "count": 1225
     },
     "westchester": {
       "name": "Westchester County, NY",
       "state": "NY",
-      "count": 1766
+      "count": 1731
     },
     "nassau": {
       "name": "Nassau County, NY",
       "state": "NY",
-      "count": 2539
+      "count": 2511
     },
     "suffolk": {
       "name": "Suffolk County, NY",
       "state": "NY",
-      "count": 3653
+      "count": 3597
     },
     "rockland": {
       "name": "Rockland County, NY",
       "state": "NY",
-      "count": 766
+      "count": 750
     },
     "bergen": {
       "name": "Bergen County, NJ",
       "state": "NJ",
-      "count": 1844
+      "count": 1852
     },
     "hudson": {
       "name": "Hudson County, NJ",
       "state": "NJ",
-      "count": 1850
+      "count": 1824
     },
     "essex": {
       "name": "Essex County, NJ",
       "state": "NJ",
-      "count": 1504
+      "count": 1505
     },
     "passaic": {
       "name": "Passaic County, NJ",
       "state": "NJ",
-      "count": 875
+      "count": 868
     },
     "union": {
       "name": "Union County, NJ",
       "state": "NJ",
-      "count": 898
+      "count": 894
     },
     "middlesex": {
       "name": "Middlesex County, NJ",
       "state": "NJ",
-      "count": 1840
+      "count": 1827
     },
     "morris": {
       "name": "Morris County, NJ",
       "state": "NJ",
-      "count": 989
+      "count": 987
     },
     "monmouth": {
       "name": "Monmouth County, NJ",
       "state": "NJ",
-      "count": 1938
+      "count": 1894
     },
     "fairfield": {
       "name": "Fairfield County, CT",
       "state": "CT",
-      "count": 1923
+      "count": 1874
     },
     "new_haven": {
       "name": "New Haven County, CT",
       "state": "CT",
-      "count": 1795
+      "count": 1779
     }
   },
   "by_status": {
-    "active": 36622,
-    "coming_soon": 280
+    "active": 36129,
+    "coming_soon": 312
   },
-  "scrape_duration_seconds": 287.5,
+  "scrape_duration_seconds": 303.5,
   "errors": []
 }
