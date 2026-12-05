@@ -1,87 +1,87 @@
 {
-  "last_updated": "2026-12-04T18:53:58.023615+00:00",
-  "total_listings": 36379,
+  "last_updated": "2026-12-05T18:45:34.849637+00:00",
+  "total_listings": 36243,
   "by_county": {
-    "New York County, NY": 269,
-    "Kings County, NY": 4290,
-    "Queens County, NY": 5400,
-    "Bronx County, NY": 1420,
-    "Richmond County, NY": 1241,
-    "Westchester County, NY": 1700,
-    "Nassau County, NY": 2510,
-    "Suffolk County, NY": 3564,
-    "Rockland County, NY": 754,
-    "Bergen County, NJ": 1876,
-    "Hudson County, NJ": 1817,
-    "Essex County, NJ": 1518,
+    "New York County, NY": 267,
+    "Kings County, NY": 4281,
+    "Queens County, NY": 5396,
+    "Bronx County, NY": 1414,
+    "Richmond County, NY": 1238,
+    "Westchester County, NY": 1685,
+    "Nassau County, NY": 2492,
+    "Suffolk County, NY": 3561,
+    "Rockland County, NY": 751,
+    "Bergen County, NJ": 1864,
+    "Hudson County, NJ": 1802,
+    "Essex County, NJ": 1511,
     "Passaic County, NJ": 871,
-    "Union County, NJ": 888,
-    "Middlesex County, NJ": 1812,
-    "Morris County, NJ": 974,
-    "Monmouth County, NJ": 1866,
-    "Fairfield County, CT": 1890,
-    "New Haven County, CT": 1787
+    "Union County, NJ": 883,
+    "Middlesex County, NJ": 1796,
+    "Morris County, NJ": 968,
+    "Monmouth County, NJ": 1853,
+    "Fairfield County, CT": 1887,
+    "New Haven County, CT": 1791
   },
   "counties": {
     "manhattan": {
       "name": "New York County, NY",
       "state": "NY",
-      "count": 269
+      "count": 267
     },
     "brooklyn": {
       "name": "Kings County, NY",
       "state": "NY",
-      "count": 4290
+      "count": 4281
     },
     "queens": {
       "name": "Queens County, NY",
       "state": "NY",
-      "count": 5400
+      "count": 5396
     },
     "bronx": {
       "name": "Bronx County, NY",
       "state": "NY",
-      "count": 1420
+      "count": 1414
     },
     "staten_island": {
       "name": "Richmond County, NY",
       "state": "NY",
-      "count": 1241
+      "count": 1238
     },
     "westchester": {
       "name": "Westchester County, NY",
       "state": "NY",
-      "count": 1700
+      "count": 1685
     },
     "nassau": {
       "name": "Nassau County, NY",
       "state": "NY",
-      "count": 2510
+      "count": 2492
     },
     "suffolk": {
       "name": "Suffolk County, NY",
       "state": "NY",
-      "count": 3564
+      "count": 3561
     },
     "rockland": {
       "name": "Rockland County, NY",
       "state": "NY",
-      "count": 754
+      "count": 751
     },
     "bergen": {
       "name": "Bergen County, NJ",
       "state": "NJ",
-      "count": 1876
+      "count": 1864
     },
     "hudson": {
       "name": "Hudson County, NJ",
       "state": "NJ",
-      "count": 1817
+      "count": 1802
     },
     "essex": {
       "name": "Essex County, NJ",
       "state": "NJ",
-      "count": 1518
+      "count": 1511
     },
     "passaic": {
       "name": "Passaic County, NJ",
@@ -91,38 +91,38 @@
     "union": {
       "name": "Union County, NJ",
       "state": "NJ",
-      "count": 888
+      "count": 883
     },
     "middlesex": {
       "name": "Middlesex County, NJ",
       "state": "NJ",
-      "count": 1812
+      "count": 1796
     },
     "morris": {
       "name": "Morris County, NJ",
       "state": "NJ",
-      "count": 974
+      "count": 968
     },
     "monmouth": {
       "name": "Monmouth County, NJ",
       "state": "NJ",
-      "count": 1866
+      "count": 1853
     },
     "fairfield": {
       "name": "Fairfield County, CT",
       "state": "CT",
-      "count": 1890
+      "count": 1887
     },
     "new_haven": {
       "name": "New Haven County, CT",
       "state": "CT",
-      "count": 1787
+      "count": 1791
     }
   },
   "by_status": {
-    "active": 36095,
-    "coming_soon": 284
+    "active": 35995,
+    "coming_soon": 248
   },
-  "scrape_duration_seconds": 285.2,
+  "scrape_duration_seconds": 288.7,
   "errors": []
 }
