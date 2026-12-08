@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-07T23:54:12.273917+00:00",
-  "total_listings": 1449,
+  "last_updated": "2026-12-08T21:59:06.610662+00:00",
+  "total_listings": 1448,
   "source": "redfin",
   "counties": {
     "manhattan": {
       "name": "New York County, NY",
       "state": "NY",
-      "count": 260
+      "count": 259
     },
     "brooklyn": {
       "name": "Kings County, NY",
@@ -21,14 +21,14 @@
     "bronx": {
       "name": "Bronx County, NY",
       "state": "NY",
-      "count": 326
+      "count": 325
     },
     "staten_island": {
       "name": "Richmond County, NY",
       "state": "NY",
-      "count": 173
+      "count": 174
     }
   },
-  "scrape_duration_seconds": 12.4,
+  "scrape_duration_seconds": 11.9,
   "errors": []
 }
