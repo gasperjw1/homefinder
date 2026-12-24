@@ -1,129 +1,128 @@
 {
-  "last_updated": "2026-12-23T17:09:19.715943+00:00",
-  "total_listings": 33166,
+  "last_updated": "2026-12-24T17:09:51.061058+00:00",
+  "total_listings": 33476,
   "by_county": {
-    "New York County, NY": 273,
-    "Kings County, NY": 4004,
-    "Queens County, NY": 5125,
-    "Bronx County, NY": 1358,
-    "Richmond County, NY": 1124,
-    "Westchester County, NY": 1504,
-    "Nassau County, NY": 2256,
-    "Suffolk County, NY": 3221,
-    "Rockland County, NY": 695,
-    "Bergen County, NJ": 1615,
-    "Hudson County, NJ": 1621,
-    "Essex County, NJ": 1356,
-    "Passaic County, NJ": 854,
-    "Union County, NJ": 791,
-    "Middlesex County, NJ": 1690,
-    "Morris County, NJ": 830,
-    "Monmouth County, NJ": 1679,
-    "Fairfield County, CT": 1614,
-    "New Haven County, CT": 1623
+    "New York County, NY": 294,
+    "Kings County, NY": 4167,
+    "Queens County, NY": 5317,
+    "Bronx County, NY": 1438,
+    "Richmond County, NY": 1137,
+    "Westchester County, NY": 1518,
+    "Nassau County, NY": 2253,
+    "Suffolk County, NY": 3248,
+    "Rockland County, NY": 692,
+    "Bergen County, NJ": 1593,
+    "Hudson County, NJ": 1602,
+    "Essex County, NJ": 1334,
+    "Passaic County, NJ": 845,
+    "Union County, NJ": 768,
+    "Middlesex County, NJ": 1676,
+    "Morris County, NJ": 808,
+    "Monmouth County, NJ": 1658,
+    "Fairfield County, CT": 1595,
+    "New Haven County, CT": 1600
   },
   "counties": {
     "manhattan": {
       "name": "New York County, NY",
       "state": "NY",
-      "count": 273
+      "count": 294
     },
     "brooklyn": {
       "name": "Kings County, NY",
       "state": "NY",
-      "count": 4004
+      "count": 4167
     },
     "queens": {
       "name": "Queens County, NY",
       "state": "NY",
-      "count": 5125
+      "count": 5317
     },
     "bronx": {
       "name": "Bronx County, NY",
       "state": "NY",
-      "count": 1358
+      "count": 1438
     },
     "staten_island": {
       "name": "Richmond County, NY",
       "state": "NY",
-      "count": 1124
+      "count": 1137
     },
     "westchester": {
       "name": "Westchester County, NY",
       "state": "NY",
-      "count": 1504
+      "count": 1518
     },
     "nassau": {
       "name": "Nassau County, NY",
       "state": "NY",
-      "count": 2256
+      "count": 2253
     },
     "suffolk": {
       "name": "Suffolk County, NY",
       "state": "NY",
-      "count": 3221
+      "count": 3248
     },
     "rockland": {
       "name": "Rockland County, NY",
       "state": "NY",
-      "count": 695
+      "count": 692
     },
     "bergen": {
       "name": "Bergen County, NJ",
       "state": "NJ",
-      "count": 1615
+      "count": 1593
     },
     "hudson": {
       "name": "Hudson County, NJ",
       "state": "NJ",
-      "count": 1621
+      "count": 1602
     },
     "essex": {
       "name": "Essex County, NJ",
       "state": "NJ",
-      "count": 1356
+      "count": 1334
     },
     "passaic": {
       "name": "Passaic County, NJ",
       "state": "NJ",
-      "count": 854
+      "count": 845
     },
     "union": {
       "name": "Union County, NJ",
       "state": "NJ",
-      "count": 791
+      "count": 768
     },
     "middlesex": {
       "name": "Middlesex County, NJ",
       "state": "NJ",
-      "count": 1690
+      "count": 1676
     },
     "morris": {
       "name": "Morris County, NJ",
       "state": "NJ",
-      "count": 830
+      "count": 808
     },
     "monmouth": {
       "name": "Monmouth County, NJ",
       "state": "NJ",
-      "count": 1679
+      "count": 1658
     },
     "fairfield": {
       "name": "Fairfield County, CT",
       "state": "CT",
-      "count": 1614
+      "count": 1595
     },
     "new_haven": {
       "name": "New Haven County, CT",
       "state": "CT",
-      "count": 1623
+      "count": 1600
     }
   },
   "by_status": {
-    "active": 32939,
-    "coming_soon": 226,
-    "pending": 1
+    "active": 33238,
+    "coming_soon": 238
   },
-  "scrape_duration_seconds": 266.3,
+  "scrape_duration_seconds": 263.5,
   "errors": []
 }
