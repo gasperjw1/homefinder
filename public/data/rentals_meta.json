@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T17:17:08.047230+00:00",
-  "total_listings": 1348,
+  "last_updated": "2026-12-26T16:30:58.231077+00:00",
+  "total_listings": 1345,
   "source": "redfin",
   "counties": {
     "manhattan": {
@@ -26,7 +26,7 @@
     "staten_island": {
       "name": "Richmond County, NY",
       "state": "NY",
-      "count": 165
+      "count": 162
     }
   },
   "scrape_duration_seconds": 11.9,
